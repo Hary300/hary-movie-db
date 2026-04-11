@@ -12,7 +12,7 @@ $('.search-button').on('click', function () {
 
 function request(keyword) {
   $.ajax({
-    url: `http://www.omdbapi.com/?apikey=b76b7724&s=${keyword}`,
+    url: `https://www.omdbapi.com/?apikey=b76b7724&s=${keyword}`,
     success: (result) => {
       console.log(result.Response);
       if (result.Response === 'True') {
@@ -28,7 +28,7 @@ function request(keyword) {
 
         $('.modal-detail-button').on('click', function () {
           $.ajax({
-            url: `http://www.omdbapi.com/?apikey=b76b7724&i=${$(this).data('imdbid')}`,
+            url: `https://www.omdbapi.com/?apikey=b76b7724&i=${$(this).data('imdbid')}`,
             success: (result) => {
               const details = showMovieDetails(result);
 
