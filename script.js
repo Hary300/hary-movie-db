@@ -51,7 +51,7 @@ function request(keyword) {
 
 function showCards(m) {
   return `
-        <div class="col-4 my-3">
+        <div class="col-3 my-3">
           <div class="card" style="width: 18rem">
             <img src="${m.Poster}" class="card-img-top" />
             <div class="card-body">
