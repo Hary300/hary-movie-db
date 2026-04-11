@@ -1,12 +1,6 @@
 # 🎬 Hary Movies DB
 
-A simple movie search web application that allows users to find movies by title using the OMDb API. This project was built as a practice to understand basic front-end development and API integration.
-
----
-
-## 🌐 Live Demo
-
-<!-- Add your live demo link here -->
+A simple movie search web application that allows users to find movies by title using the OMDb API. This project was built as a practice to understand basic front-end development and API integration. Live Demo: Live https://hary-movie-db.vercel.app/
 
 ---
 
